@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="stylesheet.css" />
+    <title>Mobi Bike Trip Calculator</title>
+  </head>
+  <body>
+    <div id="box">
+      <h1>Mobi Bike Trip Calculator</h1>
+      <label for="startStation">Starting Station:</label>
+      <select id="startStation"></select>
+      <br />
+      <br />
+
+      <label for="endStation">Destination Station:</label>
+      <select id="endStation"></select
+      ><br /><br />
+
+      <div id="submit">
+        <button id="submitbtn" onclick="calculateTrip()">
+          Calculate Price
+        </button>
+      </div>
+      <p id="result"></p>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
